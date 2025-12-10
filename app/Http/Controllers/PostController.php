@@ -80,6 +80,6 @@ class PostController extends Controller
     {
         $post = Post::findOrFail($id);
         $post->delete();
-        return redirect()->route('posts.index')->with(['success' => 'Post updated successfully!']);
+        return redirect()->route('posts.index')->with(['danger' => 'Post deleted successfully!']);
     }
 }
